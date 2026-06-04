@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Northfreak</title>
+    <!-- Redirect to guest.html to serve the secured content -->
+    <meta http-equiv="refresh" content="0;url=pages/guest.html">
+    <script>
+      // Fallback redirect using JS (replaces history so index.html is not kept)
+      (function(){
+        try {
+          window.location.replace('pages/guest.html');
+        } catch(e) {
+          window.location.href = 'pages/guest.html';
+        }
+      })();
+    </script>
+    <noscript>
+      <!-- If JavaScript is disabled, the meta refresh above will still redirect -->
+    </noscript>
+  </head>
+  <body>
+    <!-- Minimal landing page: immediately redirects to guest.html -->
+    <p>Redirecting to secure page...</p>
+  </body>
+</html>
